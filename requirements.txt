@@ -1,0 +1,22 @@
+langchain
+langchain-openai
+langchain-core
+dotenv
+langchain-google-genai
+streamlit
+# for groq
+langchain-groq
+# allow around unlimited
+langchain-diffbot
+# for memory etc
+langgraph
+langchain-community
+pypdf
+beautifulsoup4
+wikipedia
+# splitter
+langchain-text-splitters
+# vector db
+langchain-chroma
+#for data type
+pydantic
